@@ -1,0 +1,34 @@
+
+# ==========================
+# BACKEND - SPRING BOOT
+# ==========================
+
+MovieBookingApplication(Backend)/target/
+MovieBookingApplication(Backend)/.classpath
+MovieBookingApplication(Backend)/.project
+MovieBookingApplication(Backend)/.settings/
+MovieBookingApplication(Backend)/.metadata/
+
+# ==========================
+# FRONTEND - REACT
+# ==========================
+
+MovieBookingApplication(Frontend)/node_modules/
+MovieBookingApplication(Frontend)/dist/
+
+# ==========================
+# ENVIRONMENT AND SECRETS
+# ==========================
+
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# ==========================
+# LOGS AND TEMPORARY FILES
+# ==========================
+
+*.log
+.DS_Store
+Thumbs.db
